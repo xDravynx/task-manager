@@ -46,8 +46,14 @@
     --late:#ff958a;
     color-scheme:dark
 }
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
+html{
+    scroll-padding-top:env(safe-area-inset-top,0px)
+}
+
+*{
+    box-sizing:border-box
+}
+
 body{
     margin:0;
     background:var(--bg);
@@ -55,11 +61,23 @@ body{
     font:16px/1.45 "Bricolage Grotesque",system-ui,sans-serif
 }
 
-main{max-width:640px;margin:auto;padding:32px 16px}
+main{
+    max-width:640px;
+    margin:auto;
+    padding:32px 16px
+}
 
-h1{font-size:2.6rem;font-weight:800;margin:0;letter-spacing:-.02em}
+h1{
+    font-size:2.6rem;
+    font-weight:800;
+    margin:0;
+    letter-spacing:-.02em
+}
 
-#summary{color:var(--mute);margin:0 0 20px}
+#summary{
+    color:var(--mute);
+    margin:0 0 20px
+}
 
 input,select,button{
     font:inherit;
@@ -128,15 +146,39 @@ ul{
     padding:0
 }
 
-li{background:var(--card);border-left:6px solid var(--c);padding:12px;margin-bottom:6px;display:flex;gap:12px;align-items:flex-start}
+li{
+    background:var(--card);
+    border-left:6px solid var(--c);
+    padding:12px;
+    margin-bottom:6px;
+    display:flex;
+    gap:12px;
+    align-items:flex-start
+}
 
-li input[type=checkbox]{width:20px;height:20px;margin:2px 0 0;accent-color:var(--accent);flex:none}
+li input[type=checkbox]{
+    width:20px;
+    height:20px;
+    margin:2px 0 0;
+    accent-color:var(--accent);
+    flex:none
+}
 
 li form{flex:1}
 
-.body{flex:1;min-width:0;overflow-wrap:anywhere}
+.body{
+    flex:1;
+    min-width:0;
+    overflow-wrap:anywhere
+}
 
-.meta{font-size:.85rem;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap}
+.meta{
+    font-size:.85rem;
+    color:var(--mute);
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap
+}
 
 .cat{
     color:var(--c);
